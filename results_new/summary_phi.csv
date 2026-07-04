@@ -1,0 +1,4 @@
+Method,Questions,Correct,Incorrect,Accuracy (%),Avg Latency (sec)
+Baseline,51,38,13,74.51,2.53
+CoT,45,38,7,84.44,3.64
+RAG,51,48,3,94.12,1.93

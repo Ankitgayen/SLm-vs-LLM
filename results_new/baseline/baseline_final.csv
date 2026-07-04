@@ -1,0 +1,487 @@
+question_id,prediction,actual,correct,latency,raw_response,,,
+0,18,18,TRUE,2.05,18,,,
+1,3,3,TRUE,1.2,3,,,
+2,99911,70000,FALSE,3.12,70000,,,
+3,540,540,TRUE,1.79,540,,,
+4,20,20,TRUE,2.51,20,,,
+5,16,64,FALSE,4.1,16,,,
+6,1,260,FALSE,3.98,223,,,
+7,160,160,TRUE,2.75,160,,,
+8,45,45,TRUE,3.43,45,,,
+9,460,460,TRUE,2.51,460,,,
+10,390,290,FALSE,1.11,390,,,
+11,694,694,TRUE,3.27,"*   **Cost of donuts:**
+    Toula bought 3 dozen donuts at $68 per dozen.
+    Cost = 3 * $68 = $204
+
+*   **Cost of mini cupcakes:**
+    Toula bought 2 dozen mini cupcakes at $80 per dozen.
+    Cost = 2 * $80 = $160
+
+*   **Cost of mini cheesecakes:**
+    Toula bought 6 dozen mini cheesecakes at $55 per dozen.
+    Cost = 6 * $55 = $330
+
+*   **Total cost:**
+    Add the costs of all the pastries.
+    Total Cost = $204 (donuts) + $160 (mini cupcakes) + $330 (mini cheesecakes)
+    Total Cost = $694
+
+694",,,
+12,13,13,TRUE,8.47,"Here's a step-by-step calculation:
+
+1.  **Calculate annual revenue:**
+    *   Lemons per year: 7
+    *   Price per lemon: $1.50
+    *   Annual revenue = 7 lemons * $1.50/lemon = $10.50
+
+2.  **Calculate annual costs:**
+    *   Watering and feeding: $3.00
+
+3.  **Calculate annual profit (net earnings per year):**
+    *   Annual profit = Annual revenue - Annual costs
+    *   Annual profit = $10.50 - $3.00 = $7.50
+
+4.  **Determine how many years to cover the initial cost:**
+    *   Initial cost to plant the tree: $90
+    *   Let 'Y' be the number of years. We want to find when the total accumulated profit exceeds the initial cost.
+    *   Y * $7.50 > $90
+
+5.  **Solve for Y:**
+    *   Y > $90 / $7.50
+    *   Y > 12
+
+Since Y must be a whole number of years, the smallest integer greater than 12 is 13.
+At the end of 12 years, Carlos will have earned exactly $90 (12 * $7.50 = $90), meaning he has broken even but not yet started earning money.
+In the 13th year, he will earn another $7.50, making his total profit $7.50 (after covering the initial cost). This is when he starts earning money.
+
+The final answer is $\boxed{13}$",,,
+13,18,18,TRUE,4.92,"Let V be the total number of vacuum cleaners Melanie started with.
+
+1.  **At the green house:** She sold a third of her vacuum cleaners.
+    Number sold = V/3
+    Remaining = V - V/3 = 2V/3
+
+2.  **At the red house:** She sold 2 more vacuum cleaners.
+    Number sold = 2
+    Remaining = (2V/3) - 2
+
+3.  **At the orange house:** She sold half of what was left.
+    What was left before the orange house = (2V/3) - 2
+    Number sold = [(2V/3) - 2] / 2 = V/3 - 1
+    Remaining after orange house = [(2V/3) - 2] - (V/3 - 1)
+
+4.  **Vacuum cleaners left:** Melanie has 5 vacuum cleaners left.
+    So, we set the remaining amount equal to 5:
+    (2V/3) - 2 - (V/3 - 1) = 5
+
+Now, let's solve the equation for V:
+2V/3 - 2 - V/3 + 1 = 5
+(2V/3 - V/3) + (-2 + 1) = 5
+V/3 - 1 = 5
+V/3 = 5 + 1
+V/3 = 6
+V = 6 * 3
+V = 18
+
+To verify:
+- Started with 18.
+- Green house: Sold 18/3 = 6. Remaining: 18 - 6 = 12.
+- Red house: Sold 2. Remaining: 12 - 2 = 10.
+- Orange house: Sold half of what was left (half of 10) = 5. Remaining: 10 - 5 = 5.
+This matches the given information that Melanie has 5 vacuum cleaners left.
+
+The final answer is $\boxed{18}$",,,
+14,60,60,TRUE,4.73,"Here's a step-by-step solution:
+
+1.  **Calculate students in contemporary dance:**
+    Total students = 20
+    Percentage in contemporary dance = 20%
+    Number of students in contemporary dance = 20% of 20 = (20/100) * 20 = 4 students.
+
+2.  **Calculate remaining students:**
+    Remaining students = Total students - Students in contemporary dance
+    Remaining students = 20 - 4 = 16 students.
+
+3.  **Calculate students in jazz dance:**
+    Percentage of *remaining* students in jazz dance = 25%
+    Number of students in jazz dance = 25% of 16 = (25/100) * 16 = 4 students.
+
+4.  **Calculate students in hip-hop dance:**
+    The rest enrolled in hip-hop dance.
+    Students in hip-hop dance = Remaining students (after contemporary) - Students in jazz dance
+    Students in hip-hop dance = 16 - 4 = 12 students.
+
+5.  **Calculate the percentage of the entire students in hip-hop dance:**
+    Percentage in hip-hop dance = (Number of students in hip-hop / Total number of students) * 100
+    Percentage in hip-hop dance = (12 / 20) * 100
+    Percentage in hip-hop dance = (3 / 5) * 100
+    Percentage in hip-hop dance = 0.6 * 100 = 60%
+
+The final answer is $\boxed{60}$",,,
+15,125,125,TRUE,1.87,125,,,
+16,230,230,TRUE,1.59,230,,,
+17,57500,57500,TRUE,2.86,57500,,,
+18,7,7,TRUE,1.64,7,,,
+19,6,6,TRUE,4.27,"To solve this problem, we need to determine the total time Marissa has to complete the trail to achieve her desired average speed, then figure out how much time she has left for the remaining distance.
+
+1.  **Calculate the total time needed for the entire trail:**
+    *   Total distance = 12 miles
+    *   Desired average speed = 4 miles per hour
+    *   Total time needed = Total distance / Desired average speed = 12 miles / 4 mph = 3 hours.
+
+2.  **Calculate the distance Marissa has already walked:**
+    *   First part = 4 miles
+    *   Second part = 2 miles
+    *   Distance walked so far = 4 + 2 = 6 miles.
+
+3.  **Calculate the time Marissa has already spent walking:**
+    *   First part = 1 hour
+    *   Second part = 1 hour
+    *   Time spent so far = 1 + 1 = 2 hours.
+
+4.  **Calculate the remaining distance:**
+    *   Remaining distance = Total distance - Distance walked so far = 12 miles - 6 miles = 6 miles.
+
+5.  **Calculate the remaining time Marissa has to complete the trail:**
+    *   Remaining time = Total time needed - Time spent so far = 3 hours - 2 hours = 1 hour.
+
+6.  **Calculate the speed needed for the remaining distance:**
+    *   Speed = Remaining distance / Remaining time = 6 miles / 1 hour = 6 miles per hour.
+
+6",,,
+20,99,108,FALSE,4.4,99,,,
+21,10,14,TRUE,4.52,"Here's how to solve the problem step-by-step:
+
+1.  **Find Raymond's current age:**
+    Samantha is currently 31 years old.
+    Raymond was born 6 years before Samantha, which means Raymond is 6 years older than Samantha.
+    Raymond's current age = Samantha's current age + 6
+    Raymond's current age = 31 + 6 = 37 years old.
+
+2.  **Calculate how many years ago Raymond's son was born:**
+    Raymond had a son when he was 23 years old.
+    Raymond is currently 37 years old.
+    The number of years that have passed since Raymond's son was born is the difference between Raymond's current age and his age when his son was born.
+    Years ago son was born = Raymond's current age - Raymond's age when son was born
+    Years ago son was born = 37 - 23 = 14 years.
+
+Raymond's son was born 14 years ago.
+
+The final answer is $\boxed{14}$",,,
+22,7,7,TRUE,2.95,7,,,
+23,8,8,TRUE,1.6,8,,,
+24,26,26,TRUE,4.38,"Let P be the original price of the book.
+The book was bought with a 25% discount from the original price.
+This means the price Kyle paid is 100% - 25% = 75% of the original price.
+
+We are given that Kyle paid $19.50 for the book.
+So, 75% of the original price is $19.50.
+
+We can write this as an equation:
+0.75 * P = 19.50
+
+To find the original price P, we need to divide $19.50 by 0.75:
+P = 19.50 / 0.75
+
+To make the division easier, we can multiply both the numerator and the denominator by 100 to remove the decimals:
+P = (19.50 * 100) / (0.75 * 100)
+P = 1950 / 75
+
+Now, perform the division:
+P = 26
+
+So, the original price of the book was $26.
+
+To verify:
+25% of $26 = 0.25 * 26 = $6.50
+Discounted price = Original price - Discount = $26 - $6.50 = $19.50
+This matches the price Kyle paid.
+
+The final answer is $\boxed{26}$",,,
+25,2,2,TRUE,3.01,"*   **Cost of chicken meal:** $12
+*   **Cost of milk:** 5 packs * $3/pack = $15
+*   **Cost of apples:** 4 apples * $1.50/apple = $6
+
+*   **Total cost of known items:** $12 (chicken) + $15 (milk) + $6 (apples) = $33
+
+*   **Total amount paid by Marie:** $50
+
+*   **Cost of pizza boxes:** Total paid - Total cost of known items = $50 - $33 = $17
+
+*   **Cost per box of pizza:** $8.50
+
+*   **Number of pizza boxes:** Total cost of pizza boxes / Cost per box = $17 / $8.50 = 2
+
+The final answer is $\boxed{2}$",,,
+26,243,243,TRUE,4.99,"The problem asks us to calculate the total amount Mishka spent on clothing items. Mishka bought 3 pairs of shorts, 3 pairs of pants, and 3 pairs of shoes. We are given the cost of one pair of each item.
+
+1.  **Calculate the total cost for shorts:**
+    Mishka bought 3 pairs of shorts.
+    One pair of shorts costs $16.50.
+    Total cost for shorts = 3 * $16.50 = $49.50
+
+2.  **Calculate the total cost for pants:**
+    Mishka bought 3 pairs of pants.
+    One pair of pants costs $22.50.
+    Total cost for pants = 3 * $22.50 = $67.50
+
+3.  **Calculate the total cost for shoes:**
+    Mishka bought 3 pairs of shoes.
+    One pair of shoes costs $42.
+    Total cost for shoes = 3 * $42 = $126.00
+
+4.  **Calculate the total amount spent:**
+    Add the total costs for shorts, pants, and shoes.
+    Total amount spent = Cost of shorts + Cost of pants + Cost of shoes
+    Total amount spent = $49.50 + $67.50 + $126.00
+    Total amount spent = $117.00 + $126.00
+    Total amount spent = $243.00
+
+Mishka spent $243.00 on all the clothing items.
+
+The final answer is $\boxed{243}$",,,
+27,16,16,TRUE,1.75,16,,,
+28,25,25,TRUE,1.71,45 - 20 = 25,,,
+29,104,104,TRUE,3.23,"Let B be the cost of the boots.
+Let H1 be the cost of the first pair of high heels.
+Let H2 be the cost of the second pair of high heels.
+
+According to the problem:
+1. One pair of heels costs $33. So, H1 = $33.
+2. The other pair of heels costs twice as much as the first. So, H2 = 2 * H1 = 2 * $33 = $66.
+3. The two pairs of high heels together cost five dollars less than the boots. This can be written as: (H1 + H2) = B - $5.
+
+First, calculate the total cost of the two pairs of high heels:
+Total cost of heels = H1 + H2 = $33 + $66 = $99.
+
+Now, use the relationship between the total cost of heels and the cost of the boots:
+$99 = B - $5.
+
+To find the cost of the boots (B), add $5 to both sides of the equation:
+B = $99 + $5
+B = $104.
+
+The final answer is $\boxed{104}$.",,,
+30,111,145,FALSE,1.11,111,,,
+31,80,80,TRUE,5.2,"Here's how to solve the problem step-by-step:
+
+1.  **Find the first guess:**
+    The first friend says 80.
+    Guess 1 = 80
+
+2.  **Find the second guess:**
+    The second friend says ""20 more than half the first one.""
+    Half of the first guess (80) is 80 / 2 = 40.
+    20 more than 40 is 40 + 20 = 60.
+    Guess 2 = 60
+
+3.  **Find the third guess:**
+    The third friend says ""25% more than the first one.""
+    25% of the first guess (80) is 0.25 * 80 = 20.
+    25% more than 80 means 80 + 20 = 100.
+    Guess 3 = 100
+
+4.  **Calculate the average of the three guesses:**
+    The guesses are 80, 60, and 100.
+    Sum of guesses = 80 + 60 + 100 = 240.
+    Number of guesses = 3.
+    Average guess = Sum of guesses / Number of guesses = 240 / 3 = 80.
+
+The final answer is $\boxed{80}$.",,,
+32,35,35,TRUE,1.54,35,,,
+33,70,70,TRUE,4.43,70,,,
+34,23,23,TRUE,2.55,"Let R be the number of jewels Raymond has.
+Let A be the number of jewels Aaron has.
+Let S be the number of jewels Siobhan has.
+
+From the problem statement, we are given:
+1. Raymond has 40 jewels. So, R = 40.
+
+Next, we find the number of jewels Aaron has:
+2. Aaron has 5 more jewels than half of Raymond's jewels.
+   Half of Raymond's jewels = R / 2 = 40 / 2 = 20.
+   Aaron's jewels = 20 + 5 = 25. So, A = 25.
+
+Finally, we find the number of jewels Siobhan has:
+3. Siobhan has 2 fewer jewels than Aaron.
+   Siobhan's jewels = A - 2 = 25 - 2 = 23. So, S = 23.
+
+Therefore, Siobhan has 23 jewels.
+
+The final answer is $\boxed{23}$.",,,
+35,9,9,TRUE,3.18,"*   **Points in the first 20 minutes:** Mike scores 4 points.
+
+*   **Points in the second 20 minutes:** He scores 25% more points than in the first 20 minutes.
+    *   Calculate 25% of 4 points: 0.25 * 4 = 1 point.
+    *   Add this to the points from the first 20 minutes: 4 points + 1 point = 5 points.
+    *   So, in the second 20 minutes, he scores 5 points.
+
+*   **Total points:** Add the points from the first 20 minutes and the second 20 minutes.
+    *   4 points + 5 points = 9 points.
+
+The final answer is $\boxed{9}$",,,
+36,900,75,FALSE,2.41,75,,,
+37,261,2,FALSE,3.68,2,,,
+38,11,10,FALSE,2.03,10,,,
+39,32,18,FALSE,4.07,"*   **Step 1: Find Dana's running speed.**
+    *   Dana skips at 3 miles per hour.
+    *   She skips at half the speed she runs.
+    *   So, her running speed is 2 times her skipping speed.
+    *   Running speed = 3 mph * 2 = 6 mph.
+
+*   **Step 2: Find Dana's walking speed.**
+    *   Dana runs four times faster than she walks.
+    *   So, her walking speed is her running speed divided by 4.
+    *   Walking speed = 6 mph / 4 = 1.5 mph.
+
+*   **Step 3: Calculate the time spent running and walking.**
+    *   Total time = 6 hours.
+    *   Time spent running = (1/3) * 6 hours = 2 hours.
+    *   Time spent walking = (2/3) * 6 hours = 4 hours.
+
+*   **Step 4: Calculate the distance traveled while running.**
+    *   Distance = Speed * Time
+    *   Distance running = 6 mph * 2 hours = 12 miles.
+
+*   **Step 5: Calculate the distance traveled while walking.**
+    *   Distance = Speed * Time
+    *   Distance walking = 1.5 mph * 4 hours = 6 miles.
+
+*   **Step 6: Calculate the total distance traveled.**
+    *   Total distance = Distance running + Distance walking
+    *   Total distance = 12 miles + 6 miles = 18 miles.
+
+The final answer is $\boxed{18}$",,,
+41,250,200,FALSE,2.79,200,,,
+42,99,26,FALSE,1.92,26,,,35
+43,45,48,FALSE,4.9,"First, calculate the remaining calories you can consume:
+Daily calorie target = 2000 calories
+Calories already consumed = 1800 calories
+Remaining calories = 2000 - 1800 = 200 calories
+
+Next, calculate the total calories in the bag of chips:
+Calories per serving = 250 calories
+Number of servings in the bag = 5 servings
+Total calories in the bag = 250 calories/serving * 5 servings = 1250 calories
+
+Now, calculate the calorie density of the chips (calories per gram):
+Total grams in the bag = 300g
+Total calories in the bag = 1250 calories
+Calorie density = Total calories / Total grams = 1250 calories / 300g
+
+Finally, calculate how many grams of chips you can eat with your remaining calories:
+Grams you can eat = Remaining calories / Calorie density
+Grams you can eat = 200 calories / (1250 calories / 300g)
+Grams you can eat = 200 * (300 / 1250)
+Grams you can eat = (200 * 300) / 1250
+Grams you can eat = 60000 / 1250
+Grams you can eat = 6000 / 125
+Grams you can eat = 48
+
+The final answer is $\boxed{48}$",,,
+44,22,20,FALSE,2.24,20,,,
+45,104,104,TRUE,3.2,"1.  **Articles written on Monday:**
+    Meredith wrote 5 articles on Monday.
+
+2.  **Articles written on Tuesday:**
+    She wrote 2/5 times *more* articles on Tuesday than on Monday.
+    This means she wrote the Monday amount plus 2/5 of the Monday amount.
+    Articles on Tuesday = 5 + (2/5 * 5)
+    Articles on Tuesday = 5 + 2
+    Articles on Tuesday = 7 articles.
+
+3.  **Articles written on Wednesday:**
+    She wrote twice the number of articles she wrote on Tuesday.
+    Articles on Wednesday = 2 * 7
+    Articles on Wednesday = 14 articles.
+
+4.  **Total articles written in the three days:**
+    Total articles = Articles on Monday + Articles on Tuesday + Articles on Wednesday
+    Total articles = 5 + 7 + 14
+    Total articles = 26 articles.
+
+5.  **Total hours spent writing:**
+    Each article takes an average of 4 hours to research and write.
+    Total hours = Total articles * Hours per article
+    Total hours = 26 * 4
+    Total hours = 104 hours.
+
+The final answer is $\boxed{104}$",,,
+46,163,163,TRUE,4.96,"Let P_initial be the number of Post-it notes Candice had in her purse initially.
+P_initial = 80
+
+Let P_purchased be the number of Post-it notes in the package she purchased. This is the value we need to find.
+
+The total number of Post-it notes Candice had after purchasing the package is P_initial + P_purchased.
+
+At work, she used a single Post-it note on each of 220 different cups of coffee.
+So, the number of Post-it notes used is P_used = 220.
+
+She had 23 Post-it notes remaining overall.
+P_remaining = 23
+
+The relationship between these quantities is:
+(P_initial + P_purchased) - P_used = P_remaining
+
+Substitute the known values into the equation:
+(80 + P_purchased) - 220 = 23
+
+Now, solve for P_purchased:
+80 + P_purchased - 220 = 23
+P_purchased - (220 - 80) = 23
+P_purchased - 140 = 23
+
+Add 140 to both sides of the equation:
+P_purchased = 23 + 140
+P_purchased = 163
+
+So, there were 163 Post-it notes in the package she purchased.
+
+The final answer is $\boxed{163}$.",,,
+47,800,800,TRUE,4.69,"Here's a step-by-step solution:
+
+1.  **Calculate the number of blue ties:**
+    John spent $200 on blue ties, and each blue tie costs $40.
+    Number of blue ties = Total spent on blue ties / Cost per blue tie
+    Number of blue ties = $200 / $40 = 5 blue ties.
+
+2.  **Calculate the number of red ties:**
+    John buys twice as many red ties as blue ties.
+    Number of red ties = 2 * Number of blue ties
+    Number of red ties = 2 * 5 = 10 red ties.
+
+3.  **Calculate the cost of one red tie:**
+    Red ties cost 50% more than blue ties.
+    Cost of one blue tie = $40
+    Cost of one red tie = Cost of one blue tie + (0.50 * Cost of one blue tie)
+    Cost of one red tie = $40 + (0.50 * $40)
+    Cost of one red tie = $40 + $20 = $60.
+
+4.  **Calculate the total amount spent on red ties:**
+    Total spent on red ties = Number of red ties * Cost of one red tie
+    Total spent on red ties = 10 * $60 = $600.
+
+5.  **Calculate the total amount spent on all ties:**
+    Total spent on all ties = Total spent on blue ties + Total spent on red ties
+    Total spent on all ties = $200 + $600 = $800.
+
+The final answer is $\boxed{800}$",,,
+48,8,8,TRUE,1.59,8,,,
+49,30,30,TRUE,3.01,"1.  **Calculate the total number of units in the building:**
+    Number of floors = 15
+    Units per floor = 8
+    Total units = 15 floors * 8 units/floor = 120 units
+
+2.  **Determine the fraction of unoccupied units:**
+    The problem states that 3/4 of the building is occupied.
+    Therefore, the fraction of unoccupied units is 1 - 3/4 = 1/4.
+
+3.  **Calculate the total number of unoccupied units:**
+    Unoccupied units = Total units * (Fraction unoccupied)
+    Unoccupied units = 120 * (1/4)
+    Unoccupied units = 120 / 4
+    Unoccupied units = 30
+
+The final answer is $\boxed{30}$",,,
+50,29,39,FALSE,4.27,29,,,

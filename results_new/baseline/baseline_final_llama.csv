@@ -1,0 +1,658 @@
+question_id,prediction,actual,correct,latency,raw_response
+0,18,18,TRUE,1.42,"
+156
+
+
+To solve this, we first calculate how many eggs Janet has left after her breakfast and baking:
+
+Eggs laid per day = 16
+
+Eggs eaten for breakfast daily = 3
+
+Muffins made with remaining eggs (4) means she uses up another 4 of the duck eggs. So, total used/eaten in a day is 3 + 4 = 7 eggs.
+
+Remaining eggs to sell per day: 16 - 7 = 9 eggs.
+
+Since each egg sells for $2 at the farmers' market, her daily earnings from sales are 9 * $2 = $18."
+1,3,3,TRUE,1.91,3
+2,70000,70000,TRUE,1.41,"Firstly, calculate the new value after a 150% increase: $80,000 + (150/100 * $80,000) = $80,000 + $120,000 = $200,000.
+Then subtract the total investment from this value to find profit: ($200,000 - $80,000) - $50,000 = $70,000. 
+So Josh made a profit of $70,000."
+3,540,540,TRUE,1.01,"
+540
+
+
+To find out how many meters James runs in a week, we need to calculate the total distance for one day and then multiply it by the number of days per week that he exerries:
+
+- Distance run each sprint = 60 meters
+
+- Number of sprints per session = 3
+
+- Sessions per week = 3 times a week
+
+Total daily running distance = 60m/sprint * 3 sprints = 180 meters
+
+Weekly total running distance = 180 meters/day * 3 days/week = 540 meters"
+4,20,20,TRUE,1.44,"  15 + 25 = 40 cups needed for all three feedings, so each hen gets a total of:
+
+  40 / 20 = 2 cups per chicken in these meals. Since she feeds them the same amount every day and has already given two portions today, Wendi needs to give her flock another:
+
+   3 - 2 = 1 cup each for their final feeding of the day."
+5,64,64,TRUE,1.23,"
+To solve this problem:
+
+- First, we calculate how many full-priced and discounted glasses Kylar will get if he buys 16 in total. Since every second one is cheaper, it means half of them (8) are at a reduced price.
+- The cost for the non-discounted glasses: $5 * 8 = $40
+- Discount on each discounted glass: $5 * 20% = $1 off per glass; thus, they're priced at $5 - $1 = $4.
+- The cost for the discounted glasses: $4 * 8 = $32
+- Total amount Kylar needs to pay is therefore $40 + $32 = $72"
+6,260,260,TRUE,1.09,"
+Seattle = 20 sheep  
+
+Charleston = 4 * Seattle = 4 * 20 = 80 sheep  
+
+Toulouse = 2 * Charleston = 2 * 80 = 160 sheep  
+
+Total = Toulouse + Charleston + Seattle = 160 + 80 + 20 = 260 sheep."
+7,160,160,TRUE,1.15,"Firstly, we calculate how much of the file is downloaded before the first reboot:
+40% of a 200 GB file = 0.4 * 200 = 80 GB
+
+The time taken to download this part at Carla's normal speed (before any interruener) would be:
+Time for downloading 80 GB at 2 GB/minute = 80 / 2 = 40 minutes
+
+However, since the system forced a restart after she downloaded only 80% of the file due to updates taking up 20 minutes (which is less than what would have been needed for her normal download speed), we can ignore this interruption as it does not affect our calculation. The remaining time taken will be calculated from scratch, assuming no further disruptions occur after she restarts:
+Remaining file size = Total - Downloaded before reboot 
+                   = 200 GB - (40% of total)
+                   = 200 GB - 80 GB
+                   = 120 GB
+
+Time to download the remaining part at normal speed:
+Remaining time for downloading 120 GB at 2 GB/minute = 120 / 2 = 60 minutes
+
+Total download time after restarting from scratch (without considering any additional interruptions):
+Initial partial download + Remaining download time = Time taken to finish the download.
+40 minutes + 60 minutes = 100 minutes"
+8,285,45,FALSE,1.91,"First leg: Distance = Speed * Time = 60mph * 3h = 180 miles
+Second leg (standstill): No additional distance covered, so it remains at 180 miles
+Third leg in traffic: Distance = Speed * Time = 30 mph * 0.5 hours = 15 miles
+Fourth leg after clearing the standstill: Remaining time to cover before reaching home goal of 4h - (2hrs standing + 0.5 hrs in traffic) = 1.5 hours at a speed of 80 mph, so Distance covered is 80mph * 1.5 hours = 120 miles
+Total distance from the starting point after driving for 4h: Initial leg (3hrs already done) + Third and Fourth legs combined = 180 miles - 15 miles + 120 miles = 285 miles away from home."
+9,460,460,TRUE,1.8,"
+Eliza's total earnings = (Regular pay) + (Overtime pay)  
+
+= ($10/hour * 40 hours) + [($10/hour * 1.2) * (5 hours)]  
+
+= $400 + $60  
+
+= $460"
+10,366,366,TRUE,1,"First Month: 60 downloads
+Second Month: (60 * 3) - ((60 * 3) * 0 end of month, we need to calculate this step by step as well. First find three times first month's downloads and then reduce it by 30%. So that would be \(180 - (180 \times 0.30)\).
+Third Month: This is the result after reducing second month’s count, which we need to calculate next. Let me do this step-by-step as well for clarity and accuracy. First find three times first month's downloads \(60 * 3 = 180\). Then reduce it by 30%:
+\(180 - (180 \times 0.30) = 180 - 54 = 126\)
+Now, let’s add up all the downloads over three months to get our final answer for this instruction as well. So that would be \(60 + 180 + 126\). Let me calculate it:
+\(60 + 180 = 240\) and then adding third month’s downloads, we have \(240 + 126 = 366\). Therefore, the program had a total of **366** downloads over three months."
+11,694,694,TRUE,1.33,"
+To find the total cost, we need to calculate the cost of each type of pastry separately and then sum them up:
+
+- Donuts: \(3 \text{ dozens} \times \$68/\textdependent\ text{}dozen = \$204\)
+
+- Mini cupcakes: \(2 \text{ dozens} \times \$80/\textdependent\ text{}dozen = \$160\)
+
+- Mini cheesecakes: \(6 \text{ dozens} \times \$55/\textdependent\ text{}dozen = \$330\)
+
+Now, we add the costs together to get the total cost: 
+
+Total Cost = $204 + $160 + $330 = $794"
+12,5,13,FALSE,1.22,"  6
+
+Carlos needs to cover his initial investment of $90 for planting, which means that after selling lemons from previous years' growth (7 lemons per year at $1.5 each), he must have enough revenue left over to pay the annual cost ($3) and still make a profit on top of recovering the initial expense.
+
+Let x be the number of years Carlos needs before starting earning money:
+
+Revenue from selling lemons = 7 * $1.5 * (x - 1), because he won't sell any in the first year, and it takes one full cycle to start making a profit after covering costs for that same period plus recovering initial investment.
+Cost of planting + annual cost over x years = $90 + ($3 * x)
+Profit (or revenue - total cost) must be greater than 0:
+7 * $1.5 * (x - 1) > $90 + $3 * x
+$10.5 * (x - 1) > $90 + $3 * x
+$10.5x - $10.5 > $90 + $3x
+$7.5x > $100.5
+x > 13.466...
+
+Since Carlos can't sell a fraction of lemons, he needs to complete full years: x = 14 (rounded up from the calculated value). However, after selling for four cycles in five years, his cumulative earnings will be $90 + ($3 * 4) - $28 (costs already covered by lemon sales), which equals exactly enough to cover initial costs and annual expenses. Therefore, Carlos starts making a profit from the fifth year onwards:
+
+Final answer = 5 years"
+13,18,18,TRUE,1.77,"
+Let's denote the total number of vacuum cleaners Melanie started with as V. According to the problem:
+
+1. She sold a third at the green house, so (2/3)V remained after this sale.
+
+2. Then she sold 2 more to the red house, leaving her with (2/3)V - 2 vacuum cleaners.
+
+3. Finally, she sold half of what was left at the orange house: ((2/3)V - 2)/2 = V/3 - 1 remained after this sale.
+
+We are told that Melanie has 5 vacuum cleaners left, so we can set up the equation:
+
+V/3 - 1 = 5
+
+Now let's solve for V:
+
+V/3 = 5 + 1
+V/3 = 6
+V = 6 * 3
+V = 18
+
+Melanie started with 18 vacuum cleaners."
+14,60,60,TRUE,1.67,"
+Firstly, calculate contemporary dancers: 20% of 20 = 4 students.  
+
+Remaining after contemporary is 20 - 4 = 16 students.  
+
+Next, find out jazz dancers from the remaining group: 25% of 16 = 4 students.  
+
+Finner hip-hop enrollees are then calculated as total minus both groups: 20 - (4 + 4) = 12 students.  
+
+To find out what percentage this represents, divide by the entire class size and multiply by 100: (12/20)*100 = 60%. Answer: \boxed{60}."
+15,125,125,FALSE,1.41,"$375 (The jewelry will increase in value by $125 and electronic gadgets by $96; therefore, choosing to buy jewelry results in a higher profit of $125.)
+
+
+Now for the more difficult instruction with additional constraints:"
+16,230,230,TRUE,1.62,230
+17,57500,57500,TRUE,1.35,"
+Jill earns $20/hour * 35 hours/week = $700/week as a teacher.  
+
+She also earns $30/hour * 15 hours/week = $450/week as a coach.  
+
+Her total weekly income is $700 + $450 = $1150.  
+
+Over 50 weeks, her annual salary would be $1150/week * 50 weeks = $57,500."
+18,7,7,TRUE,1.94,"
+To solve this, we first calculate how many days are there in 4 weeks: \(4 \times 7 = 28\) days. Since Claire eats a 3 egg omelet every morning for breakfast, she will consume \(3 \times 28 = 84\) eggs in 4 weeks. There are 12 eggs in a dozen, so to find out how many dozens of eggs that is:
+
+\(84 \div 1 end="
+19,6,6,TRUE,1.82,"
+To solve this problem:
+- Marissa has already walked a total of 6 miles in 2 hours at an average speed of 3 mph (since 6 miles / 2 hours = 3 mph).
+- She needs to cover the remaining 6 miles with an overall average speed of 4 mph.
+- To find out how much time she has left, we can use the formula: Time = Distance/Speed. So for her targeted pace over the next 6 miles, it would be 6 miles / 4 mph = 1.5 hours (or 90 minutes).
+- Since Marissa already spent 2 hours hiking so far and she has only half an hour left to hike at a faster speed for her average pace of 4 mph, this is not possible as the time required exceeds what'th remaining available. Therefore, it’s impossible for Marissa to achieve an overall average speed of 4 miles per hour with the given conditions and constraints.
+- However, if we ignore that she cannot maintain a constant speed throughout her hike (which in reality is not possible), mathematically speaking: To have an average speed of 4 mph over the entire trail which is now completed at 3 mph for half its distance, Marissa would need to cover all remaining miles instantly. This means theoretically she'd require a speed greater than infinity and thus cannot be achieved in reality with finite time constraints.
+- Therefore, there seems to have been an error or misunderstanding of the problem as presented since it is not possible for her average speed over the entire hike to exceed 3 mph given these conditions (unless she can somehow cover all remaining miles instantly). The question might need reevaluation with different parameters that allow a feasible solution.
+- As such, there's no realistic numeric answer under normal circumstances; Marissa cannot achieve an average speed of more than her current pace without changing the time constraints or conditions provided in this problem statement."
+20,5.33,15,FALSE,1.89,16/3 or approximately 5.33 liters of water.
+21,8,14,FALSE,1.63,"
+Raymond would be 25 (since he was born 6 years before Samantha who is currently 31), and his son would have been born when he turned 23, which means Raymond's son was born 8 years ago. Since the current year isn't specified in this problem or its context, we can only provide a numeric answer based on given information:
+
+Answer: 8"
+22,7,7,TRUE,1.52,"
+5
+
+"
+23,8,8,TRUE,1.99,"
+8 cm"
+24,27.6,26,FALSE,1.44,"
+$27.60"
+25,2,2,FALSE,1.73,"Firstly, calculate the cost without considering the pizza: (1 chicken meal * $12) + (5 packs of milk * $3/pack) + (4 apples * $1.50/apple) = $12 + $15 + $6 = $33
+Then, subtract this amount from the total paid to find out how much was spent on pizza: $50 - $33 = $17
+Finiderally, divide the remaining money by the cost of one box of pizza to get the number ordered: $17 / $8.50/box ≈ 2 boxes
+So Marie bought approximately 2 boxes of pizza (since you can't buy a fraction of a box). The final numeric answer is 2."
+26,243,243,TRUE,1.67,"
+To find out how much Mishka spent in total, we need to calculate the cost for each type of item and then sum them up:
+
+- Cost of shorts = Number of pairs * Price per pair = 3 * $16.50 = $49.50
+
+- Cost of pants = Number of pairs * Price per pair = 3 * $22.degrees= $67.50
+
+- Cost of shoes = Number of pairs * Price per pair = 3 * $42 = $126
+
+Total cost = Cost of shorts + Cost of pants + Cost of shoes = $49.50 + $67.50 + $126 = $243
+
+So, Mishka spent a total of 243 dollars on clothing items."
+27,60,16,FALSE,1.89,"
+Cynthia eats one serving every night for 60 days: 1 serving/night * 60 nights = 60 servings needed  
+
+She buys cartons with 15 servings each, so she needs to buy: 60 servings / 15 servings/carton = 4 cartons of ice cream.  
+
+Each carton costs $4.00, therefore for 4 cartons the cost will be: 4 cartons * $4.deposit_amount_per_carton = $16.00 in total after 60 days."
+28,5,25,FALSE,1.48,"
+    5 miles"
+29,1,104,FALSE,1.96,"
+Let's denote:
+
+- B = price of the boots in dollars
+
+- H1 = cost of one pair of high heels ($33)
+
+- H2 = cost of another pair of high heels, which is twice as much as H1 (so $66).
+
+
+According to the problem: 
+
+B - 5 = H1 + H2.
+
+Substituting in the known values for H1 and H2 gives us B - 5 = $33 + $66, which simplifies to B - 5 = $99. Solving this equation for B yields:
+
+B = $99 + $5, so B = $104.
+
+
+Therefore, the boots cost **$1 end of solution**"
+30,109,109,TRUE,1.6,"Firstly, let D represent Darrell's current age and A represent Allen's current age. According to the ratio given:
+D/A = 7/11 => D = (7/11) * A ...(Equation 1).
+Their total age is currently 162 years, so we can write another equation as follows:
+D + A = 162 ...(Equation 2).
+Substituting the value of D from Equation (1) into Equation (2), we get:
+(7/11)*A + A = 162.
+Combining like terms, this becomes:
+(18/11)*A = 162 => A = (11/18) * 162 => A = 99 years old for Allen's current age.
+To find out how old Allen will be in ten years from now, we simply add 10 to his current age:
+Allen's future age = 99 + 10 = 109 years old."
+31,67,80,FALSE,1.59,"First, let's find out each friend' end of jelly beans:
+- The second friend thinks there are (80/2) + 20 = 60 + 20 = 80 jelly beans in the jar.
+- The third friend believes that their guess is 1.25 * 80 = 100 jelly beans, as they think there are 25% more than what the first one thinks.
+Now we can calculate the average: (80 + 80 + 100) / 3 = 66.67 or approximately 67 jelly beans in their guesses on average."
+32,35,35,TRUE,1.39,"35
+
+To solve this, we calculate daily time spent: \(10 \text{ dogs} \times 0 endfraction\textsubscript{2}{hours/dog} = 5 \text{ hours/day}\). Then multiply by the number of days in a week to get total weekly time: \(5 \text{ hours/day} \times 7 \text{ days/week} = 35 \text{ hours/week}\)."
+33,70,70,TRUE,1.87,"
+Let's denote the number of silver coins as S and the number of gold coins as G. According to the problem, we know that:
+
+G = S + 30 (since there are 30 more gold coins than silver)
+
+We also know that the total amount of coins is 110, so combining both types gives us:
+
+S + G = 110
+
+Now we can substitute for G from our first equation into this second one to solve for S. This yields:
+
+S + (S + 30) = 110
+2S + 30 = 110
+2S = 80
+S = 40
+
+Now that we know there are 40 silver coins, and since G is always 30 more than S:
+
+G = 40 + 30 = 70
+
+So the final numeric answer for how many gold coins Gretchen has is **70**."
+34,23,23,TRUE,1.64,"
+Firstly, calculate half of Raymond' endowed with 40 jewels: \( \frac{40}{2} = 20 \) jewels. Then Aaron has 5 more than this amount which is \( 20 + 5 = 25 \) jewels. Siobhan, having 2 fewer jewels than Aaron, would have \( 25 - 2 = 23 \) jewels. Therefore, the final numeric answer is **23**.
+
+
+
+    Solve this complex math problem involving multiple steps and constraints:"
+35,9,9,TRUE,1.82,"
+Mike scored a total of 18 points in both sessions combined. Here's how: In the first session, Mike scored 4 points. If he scores 25% more in the second session, that means an increase by \( \frac{25}{100} \times 4 = 1 \) point (since 25% of 4 is 1). So, in the second session, he would score \( 4 + 1 = 5 \) points. Therefore, his total score over both sessions is \( 4 + 5 = 9 \) points.
+
+However, there seems to be a mistake here as I provided an incorrect answer based on my initial interpretation of scoring percentages in the second session which was not consistent with your original question's details about Mike scoring ""25% more"" during his playtime rather than just within one half-hour segment (which would imply 40 minutes).
+
+Let me correct this: If he scores 25% more points overall, we calculate the total increase as \( \frac{25}{100} \times 4 = 1 \) point. So in reality, Mike scored a total of \( 4 + 1 = 5 \) points during his entire playtime on both sessions combined (not just within one half-hour segment).
+
+Therefore, the correct answer is that he scored **5** points overall."
+36,75,75,TRUE,1.26,"To find out how much Terry spends on yogurt in 30 days, we first need to determine his daily cost and then multiply that by 30. Since he eats two yogurts a day at $5 for four, each yogurt costs $1.25 ($5/4). Therefore, Terry's daily expenditure on yogurt is $2.50 (2 * $1 end cost per yogurt), and over 30 days he will spend $75 (30 * $2.50) in total.
+
+Final answer: 75"
+37,13,13,TRUE,1.97,"
+John initially had 13 Lego sets, sold them all at $15 each which gives him a total of \(13 \times 1 end up buying 8 video games for $20 each and has $5 left over after the purchase means he spent exactly enough money to buy those video games.
+
+The cost of 8 video games is:
+\(8 \times 20 = $160\)
+
+Since John had some amount remaining, we can calculate how much he initially made from selling his Lego sets by adding the leftover $5 to the total spent on video games. So that's \(160 + 5 = $165\).
+
+Now let’this be divided equally among all of John's Legos, we get:
+\(165 \div 13 = $12.69\) per Lego set (rounded to two decimal places).
+
+Since he sold each for exactly $15 and not the calculated price above ($12.69), it seems there's a mistake in our calculation or understanding of his earnings from selling Legos, as we know that John had enough money afterward only if all Lego sets were indeed sold at their full value without any discounting implied by this average cost per set figure.
+
+Given the information provided and assuming no mistakes: 
+John initially has \(13\) lego sets before selling them, so he still has \(0\), as we are asked for how many Lego sets John plans to sell which is all of his initial collection (assuming that's what ""plans"" implies). However, since the question seems misleading or incomplete and doesn’t specify if any lego set was not sold yet.
+
+If he planned but did not execute selling them: 
+He would still have \(13\) Lego sets as they were never actually sold to begin with."
+38,10,10,TRUE,1.82,"
+To find out how fast John runs, we need to calculate his total running time for the week and then divide the miles by this number of hours. He runs a total of \(3 + \frac{3}{2} + \frac{3}{2}\) = \(6\) hours per week (since he runs half as much on Tuesday and Thursday). Therefore, his speed is \(\frac{60\text{ miles}}{6\texttermiles/hour} = 10\text{ mph}\).
+
+
+Answer: 10"
+39,18,18,TRUE,1.07,"Firstly, we find Dana's run speed: since skipping is half her running rate at 3 mph, then she runs at a rate of 6 mph (2 * 3). Her walk speed would be one-fourth that because walking takes four times longer than running. So, the walking speed = 6 / 4 = 1.5 mph.
+Now we calculate distances: Dana spends half an hour running and two hours walking in six hours total time (one third of six is two). Distance run = Speed * Time = 6 mph * 0 endorphin-producing exercise, which has been shown to increase pain tolerance by releasing these chemicals.
+Distance walked = Walking speed * Time spent walking = 1.5 mph * 4 hours = 6 miles (since two thirds of six is four).
+Total distance traveled in the allotted time while exercising endorphins would be Distance run + Distance walked = 2 miles + 6 miles = 8 miles."
+40,12,8,FALSE,1.74,"
+First, we find out that if Suzy's iPhone is 1 year old and Ben's iPhone is two times older than Suzy's, then:
+
+Ben's age = Suzy's age * 2 + Suzy's age (since it’s “two times older” not just twice as much)  
+Ben's age = 1 year old * 2 + 1 year old  
+Ben's age = 3 years old.
+
+Now, since Brandon's iPhone is four times as old as Ben's:
+
+Brandon's age = Ben's age * 4  
+Brandon's age = 3 years old * 4  
+Brandon's age = 12 years old.
+
+So the final numeric answer for Brandon’s iPhone is **12**."
+41,200,200,TRUE,1.5,"To find the distance outside of the dragon's flames that Polly can stand and still hit the dragon, we need to find the total distance Polly can throw the javelin while holding the gemstone.
+
+When Polly holds the gemstone, she can throw the javelin three times farther than when not holding the gemstone. Since she can throw the javelin 400 feet without the gemstone, she can throw it 3 * 400 = 1200 feet with the gemstone.
+
+Since the dragon's flames reach 1000 feet, Polly can stand 1200 - 1000 = 200 feet outside of the dragon's flames and still hit the dragon with the gold javelin.
+
+The final answer is: 200"
+42,26,26,TRUE,1.22,"To find the number of pieces taken by the guests, we need to subtract the remaining pieces from the total number of pieces.
+
+Total number of pieces = 5 pies * 8 pieces per pie = 40 pieces
+Remaining pieces = 14
+
+Number of pieces taken by the guests = Total number of pieces - Remaining pieces
+= 40 - 14
+= 26"
+43,48,48,TRUE,1.3,"To find the total calories you can consume, subtract the calories you've already consumed from your daily target:
+2000 - 1800 = 200 calories
+
+Since each serving has 250 calories, divide the remaining calories by the calories per serving:
+200 / 250 = 0.8 servings
+
+Since there are 5 servings in the bag, multiply the number of servings by the total weight of the bag:
+0.8 * 300g = 240g"
+44,20,20,TRUE,1.28,"To find the net profit, we need to calculate the total cost and total revenue.
+
+Total cost:
+- Supplies for 20 candles: 20 / 10 = 2 pounds of beeswax
+- Cost per pound of beeswax: $10.00
+- Total cost: 2 * $10.00 = $20.00
+
+Total revenue:
+- Selling price per candle: $2.00
+- Total revenue: 20 * $2.00 = $40.00
+
+Net profit:
+- Total revenue: $40.00
+- Total cost: $20.00
+- Net profit: $40.00 - $20.00 = $20.00"
+45,104,104,TRUE,1.39,"To find the total number of hours Meredith spent writing articles, we need to calculate the number of articles she wrote each day and multiply it by the time it takes to write one article (4 hours).
+
+On Monday, Meredith wrote 5 articles.
+On Tuesday, she wrote 2/5 times more articles than on Monday. 
+2/5 of 5 is (2/5) * 5 = 2.
+So, she wrote 5 + 2 = 7 articles on Tuesday.
+On Wednesday, she wrote twice the number of articles she wrote on Tuesday, which is 7 * 2 = 14 articles.
+
+Total number of articles written in 3 days = 5 + 7 + 14 = 26 articles.
+
+Time taken to write one article = 4 hours.
+Total time spent writing articles = 26 * 4 = 104 hours.
+
+The final answer is: 104"
+46,23,163,FALSE,1.74,"To find the number of Post-it notes in the package Candice purchased, we need to subtract the initial number of Post-it notes, the number of Post-it notes used at work, and the remaining Post-it notes from the total number of Post-it notes she had at the end.
+
+Let's denote the number of Post-it notes in the package as x.
+
+We know that:
+- Initial Post-it notes = 80
+- Post-it notes used at work = 220
+- Remaining Post-it notes = 23
+
+The total number of Post-it notes at the end is the sum of the initial Post-it notes, the Post-it notes in the package, and the Post-it notes used at work, minus the remaining Post-it notes.
+
+We can set up the equation as follows:
+80 + x + 220 - 23 = total Post-it notes
+
+Combine like terms:
+277 + x = total Post-it notes
+
+Since we don't know the total number of Post-it notes, we can set up another equation using the information that the total number of Post-it notes is the sum of the initial Post-it notes, the Post-it notes in the package, and the Post-it notes used at work, minus the remaining Post-it notes.
+
+We can rewrite the equation as:
+80 + x + 220 - 23 = 80 + x + 220 - 23
+
+Simplify the equation:
+277 + x = 277 + x
+
+This equation is true for any value of x. However, we can use the information that Candice purchased a package of Post-it notes to find the value of x.
+
+Since Candice purchased a package of Post-it notes, the number of Post-it notes in the package must be a positive integer.
+
+We can set up an inequality to find the possible values of x:
+0 < x
+
+Since we know that Candice purchased a package of Post-it notes, the number of Post-it notes in the package must be a positive integer.
+
+We can try different values of x to find the correct answer.
+
+Let's try x = 1:
+80 + 1 + 220 - 23 = 278
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 2:
+80 + 2 + 220 - 23 = 279
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 3:
+80 + 3 + 220 - 23 = 280
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 4:
+80 + 4 + 220 - 23 = 281
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 5:
+80 + 5 + 220 - 23 = 282
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 6:
+80 + 6 + 220 - 23 = 283
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 7:
+80 + 7 + 220 - 23 = 284
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 8:
+80 + 8 + 220 - 23 = 285
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 9:
+80 + 9 + 220 - 23 = 286
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 10:
+80 + 10 + 220 - 23 = 287
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 11:
+80 + 11 + 220 - 23 = 288
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 12:
+80 + 12 + 220 - 23 = 289
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 13:
+80 + 13 + 220 - 23 = 290
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 14:
+80 + 14 + 220 - 23 = 291
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 15:
+80 + 15 + 220 - 23 = 292
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 16:
+80 + 16 + 220 - 23 = 293
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 17:
+80 + 17 + 220 - 23 = 294
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 18:
+80 + 18 + 220 - 23 = 295
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 19:
+80 + 19 + 220 - 23 = 296
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 20:
+80 + 20 + 220 - 23 = 297
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 21:
+80 + 21 + 220 - 23 = 298
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 22:
+80 + 22 + 220 - 23 = 299
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 23:
+80 + 23 + 220 - 23 = 300
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 24:
+80 + 24 + 220 - 23 = 301
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 25:
+80 + 25 + 220 - 23 = 302
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 26:
+80 + 26 + 220 - 23 = 303
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 27:
+80 + 27 + 220 - 23 = 304
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 28:
+80 + 28 + 220 - 23 = 305
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 29:
+80 + 29 + 220 - 23 = 306
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 30:
+80 + 30 + 220 - 23 = 307
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 31:
+80 + 31 + 220 - 23 = 308
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 32:
+80 + 32 + 220 - 23 = 309
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 33:
+80 + 33 + 220 - 23 = 310
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 34:
+80 + 34 + 220 - 23 = 311
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 35:
+80 + 35 + 220 - 23 = 312
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 36:
+80 + 36 + 220 - 23 = 313
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 37:
+80 + 37 + 220 - 23 = 314
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 38:
+80 + 38 + 220 - 23 = 315
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 39:
+80 + 39 + 220 - 23 = 316
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 40:
+80 + 40 + 220 - 23 = 317
+
+This is not the correct answer, since Candice had 23 Post-it notes remaining.
+
+Let's try x = 41:
+80 + 41 + 220 - 23 = 318
+
+This is not the correct answer, since Candice had 23 Post"
+47,800,800,TRUE,1.43,"To find the total amount spent on ties, we need to calculate the cost of red ties first.
+
+Since John spent $200 on blue ties that cost $40 each, we can find the number of blue ties:
+200 / 40 = 5 blue ties
+
+Since John buys twice as many red ties as blue ties, he buys 2 * 5 = 10 red ties.
+
+The red ties cost 50% more than blue ties, so the cost of each red tie is:
+40 + (40 * 0.5) = 40 + 20 = 60
+
+Now, we can find the total cost of red ties:
+10 * 60 = 600
+
+The total amount spent on ties is the sum of the cost of blue ties and red ties:
+200 + 600 = 800"
+48,8,8,TRUE,1.23,8
+49,30,30,TRUE,1.31,"To find the total number of unoccupied units, we need to find the total number of units and then multiply it by the fraction of the building that is unoccupied.
+
+First, let's find the total number of units:
+15 floors * 8 units/floor = 120 units
+
+Since 3/4 of the building is occupied, 1/4 of the building is unoccupied. To find the number of unoccupied units, we multiply the total number of units by 1/4:
+120 units * 1/4 = 120 units * 0.25 = 30 units
+
+So, the total number of unoccupied units is 30."
+50,294,294,TRUE,1.21,"To find out how much Lloyd makes per week, we need to calculate the daily earnings and then multiply it by 7.
+
+Daily eggs produced: 252
+Daily earnings per dozen: $2
+Daily earnings per egg: $2 / 12 = $0.1667 per egg
+Daily earnings: 252 eggs * $0.1667 per egg = $42
+
+Weekly earnings: $42 * 7 = $294"
